@@ -1,0 +1,1712 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>LEAD Clinics | Diabetes & Endocrinology</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'DM Sans',sans-serif;
+background:#f7fbfd;
+color:#102030;
+overflow-x:hidden;
+}
+
+img{
+max-width:100%;
+display:block;
+}
+
+:root{
+
+--primary:#0f7aa8;
+--dark:#102030;
+--light:#f7fbfd;
+--white:#ffffff;
+--gold:#d4b06a;
+--text:#64748b;
+
+}
+
+section{
+padding:110px 7%;
+}
+
+.container{
+max-width:1400px;
+margin:auto;
+}
+
+.section-tag{
+
+font-size:.75rem;
+letter-spacing:.22em;
+text-transform:uppercase;
+color:var(--primary);
+margin-bottom:1rem;
+font-weight:700;
+
+}
+
+.section-title{
+
+font-family:'Cormorant Garamond',serif;
+font-size:clamp(3rem,5vw,5.5rem);
+line-height:1.02;
+margin-bottom:1.2rem;
+
+}
+
+.section-sub{
+
+max-width:700px;
+line-height:1.9;
+color:var(--text);
+
+}
+
+/* =========================
+NAVBAR
+========================= */
+
+nav{
+
+position:fixed;
+top:0;
+left:0;
+width:100%;
+
+padding:22px 7%;
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+
+z-index:999;
+
+transition:.35s;
+
+}
+
+nav.scrolled{
+
+background:rgba(255,255,255,.94);
+
+backdrop-filter:blur(18px);
+
+box-shadow:0 10px 40px rgba(0,0,0,.06);
+
+}
+
+.logo{
+
+font-family:'Cormorant Garamond',serif;
+
+font-size:2rem;
+
+font-weight:700;
+
+text-decoration:none;
+
+color:white;
+
+z-index:1001;
+
+}
+
+nav.scrolled .logo{
+color:#102030;
+}
+
+/* NAV LINKS */
+
+.nav-links{
+
+display:flex;
+gap:2rem;
+align-items:center;
+
+transition:.4s;
+
+}
+
+.nav-links a{
+
+text-decoration:none;
+
+font-size:.82rem;
+
+letter-spacing:.14em;
+
+text-transform:uppercase;
+
+color:white;
+
+transition:.3s;
+
+}
+
+nav.scrolled .nav-links a{
+color:#102030;
+}
+
+.nav-btn{
+
+padding:14px 26px;
+
+border-radius:50px;
+
+background:white;
+
+color:#102030 !important;
+
+font-weight:700;
+
+}
+
+/* =========================
+NAVBAR
+========================= */
+
+.navbar{
+
+position:fixed;
+
+top:0;
+left:0;
+
+width:100%;
+
+padding:22px 7%;
+
+display:flex;
+
+justify-content:space-between;
+align-items:center;
+
+background:white;
+
+z-index:9999;
+
+box-shadow:0 10px 30px rgba(0,0,0,0.05);
+
+}
+
+/* LOGO */
+
+.logo a{
+
+text-decoration:none;
+
+font-size:2rem;
+
+font-family:'Cormorant Garamond', serif;
+
+font-weight:700;
+
+color:#102030;
+
+}
+
+/* DESKTOP MENU */
+
+.nav-menu{
+
+display:flex;
+
+align-items:center;
+
+gap:2.5rem;
+
+}
+
+.nav-menu a{
+
+text-decoration:none;
+
+font-size:.9rem;
+
+letter-spacing:.15em;
+
+text-transform:uppercase;
+
+color:#102030;
+
+transition:.3s;
+
+}
+
+.nav-menu a:hover{
+
+color:#0f7aa8;
+
+}
+
+/* HAMBURGER */
+
+.hamburger{
+
+display:none;
+
+flex-direction:column;
+
+gap:6px;
+
+cursor:pointer;
+
+}
+
+.hamburger span{
+
+width:28px;
+height:2px;
+
+background:#102030;
+
+transition:.3s;
+
+}
+
+/* =========================
+MOBILE
+========================= */
+
+@media(max-width:768px){
+
+.hamburger{
+display:flex;
+z-index:10001;
+}
+
+.nav-menu{
+
+position:fixed;
+
+top:0;
+right:-100%;
+
+width:270px;
+height:100vh;
+
+background:white;
+
+display:flex;
+
+flex-direction:column;
+
+justify-content:center;
+align-items:flex-start;
+
+padding:40px;
+
+gap:2rem;
+
+transition:.4s ease;
+
+box-shadow:-10px 0 30px rgba(0,0,0,0.08);
+
+}
+
+.nav-menu.active{
+right:0;
+}
+
+.nav-menu a{
+
+font-size:1rem;
+
+color:#102030;
+
+}
+
+}
+
+/* =========================
+HERO
+========================= */
+
+#hero{
+
+min-height:100vh;
+display:flex;
+align-items:center;
+
+background:
+linear-gradient(to right, rgba(5,25,35,.92), rgba(5,25,35,.72)),
+url('https://images.unsplash.com/photo-1584982751601-97dcc096659c?q=80&w=1800&auto=format&fit=crop');
+
+background-size:cover;
+background-position:center;
+
+}
+
+.hero-grid{
+
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:5rem;
+align-items:center;
+
+}
+
+.hero-left{
+color:white;
+}
+
+.hero-title{
+
+font-family:'Cormorant Garamond',serif;
+font-size:clamp(4rem,7vw,7rem);
+line-height:.92;
+margin-bottom:2rem;
+
+}
+
+.hero-sub{
+
+font-size:1.05rem;
+line-height:2;
+color:rgba(255,255,255,.72);
+max-width:620px;
+margin-bottom:2.5rem;
+
+}
+
+.hero-buttons{
+
+display:flex;
+gap:1rem;
+flex-wrap:wrap;
+
+}
+
+.hero-btn{
+
+padding:18px 34px;
+border-radius:60px;
+text-decoration:none;
+font-size:.82rem;
+letter-spacing:.15em;
+text-transform:uppercase;
+transition:.35s;
+
+}
+
+.hero-primary{
+
+background:linear-gradient(135deg,var(--gold),#b8924f);
+color:white;
+
+}
+
+.hero-secondary{
+
+border:1px solid rgba(255,255,255,.15);
+color:white;
+
+}
+
+.hero-right{
+position:relative;
+}
+
+.hero-card{
+
+border-radius:34px;
+overflow:hidden;
+box-shadow:0 40px 80px rgba(0,0,0,.18);
+
+}
+
+.hero-card img{
+
+width:100%;
+height:720px;
+object-fit:cover;
+
+}
+
+.hero-floating{
+
+position:absolute;
+bottom:30px;
+left:-30px;
+background:white;
+padding:1.5rem 1.8rem;
+border-radius:24px;
+box-shadow:0 20px 50px rgba(0,0,0,.08);
+
+}
+
+.hero-floating h3{
+
+font-family:'Cormorant Garamond',serif;
+font-size:2rem;
+margin-bottom:.3rem;
+
+}
+.section-tag{
+    margin-top: 20px;
+}
+
+/* =========================
+SERVICES
+========================= */
+
+.services-grid{
+
+margin-top:5rem;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+gap:2rem;
+
+}
+
+.service-card{
+
+background:white;
+border-radius:30px;
+overflow:hidden;
+text-decoration:none;
+box-shadow:0 20px 50px rgba(15,23,42,.06);
+transition:.4s;
+
+}
+
+.service-card:hover{
+transform:translateY(-10px);
+}
+
+.service-card img{
+
+width:100%;
+height:250px;
+object-fit:cover;
+
+}
+
+.service-content{
+padding:2rem;
+}
+
+.service-top{
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+margin-bottom:1rem;
+
+}
+
+.service-content h3{
+
+font-family:'Cormorant Garamond',serif;
+font-size:2rem;
+color:#102030;
+
+}
+
+.service-arrow{
+
+width:48px;
+height:48px;
+border-radius:50%;
+display:flex;
+align-items:center;
+justify-content:center;
+background:linear-gradient(135deg,#102030,#215c77);
+color:white;
+font-size:1.1rem;
+transition:.35s;
+
+}
+
+.service-card:hover .service-arrow{
+transform:rotate(45deg);
+}
+
+.service-content p{
+
+line-height:1.8;
+color:#64748b;
+
+}
+
+/* =========================
+DOCTOR
+========================= */
+
+.doctor-grid{
+
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:5rem;
+align-items:center;
+margin-top:4rem;
+
+}
+
+.doctor-image{
+
+width:100%;
+height:760px;
+object-fit:cover;
+border-radius:34px;
+
+}
+
+.doctor-name{
+
+font-family:'Cormorant Garamond',serif;
+font-size:3.2rem;
+margin-bottom:1rem;
+
+}
+
+.doctor-desc{
+
+line-height:2;
+color:#64748b;
+margin-bottom:2rem;
+
+}
+
+.doctor-points{
+display:grid;
+gap:1.5rem;
+}
+
+.doctor-point{
+
+display:flex;
+gap:1rem;
+
+}
+
+.point-icon{
+
+width:48px;
+height:48px;
+border-radius:14px;
+background:#e0f2fe;
+display:flex;
+align-items:center;
+justify-content:center;
+font-weight:700;
+flex-shrink:0;
+
+}
+
+/* =========================
+REVIEWS
+========================= */
+
+.reviews-grid{
+
+margin-top:4rem;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:2rem;
+
+}
+
+.review-card{
+
+background:white;
+padding:2rem;
+border-radius:28px;
+box-shadow:0 20px 50px rgba(15,23,42,.05);
+
+}
+
+.review-user{
+
+display:flex;
+align-items:center;
+gap:1rem;
+margin-bottom:1.5rem;
+
+}
+
+.review-profile{
+
+width:58px;
+height:58px;
+border-radius:50%;
+object-fit:cover;
+
+}
+
+.stars{
+color:#eab308;
+margin-top:.3rem;
+}
+
+.review-card p{
+
+line-height:1.9;
+color:#64748b;
+
+}
+
+/* =========================
+GALLERY
+========================= */
+
+.gallery-grid{
+
+margin-top:5rem;
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:1.5rem;
+
+}
+
+.gallery-card{
+
+background:white;
+border-radius:26px;
+overflow:hidden;
+box-shadow:0 20px 50px rgba(15,23,42,.06);
+
+}
+
+.gallery-card img{
+
+width:100%;
+height:240px;
+object-fit:cover;
+
+}
+
+.gallery-content{
+padding:1.5rem;
+}
+
+.gallery-content h3{
+
+font-family:'Cormorant Garamond',serif;
+font-size:1.6rem;
+margin-bottom:.7rem;
+
+}
+
+.gallery-content p{
+
+line-height:1.8;
+color:#64748b;
+font-size:.92rem;
+
+}
+
+/* =========================
+APPOINTMENT
+========================= */
+
+#appointment{
+
+background:
+linear-gradient(rgba(10,20,30,.92),rgba(10,20,30,.92)),
+url('https://images.unsplash.com/photo-1584515933487-779824d29309?q=80&w=1800&auto=format&fit=crop');
+
+background-size:cover;
+background-position:center;
+
+color:white;
+
+}
+
+.appt-grid{
+
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:5rem;
+align-items:center;
+
+}
+
+.form-card{
+
+background:rgba(255,255,255,.08);
+padding:3rem;
+border-radius:30px;
+backdrop-filter:blur(18px);
+
+}
+
+.form-card input,
+.form-card select{
+
+width:100%;
+padding:18px;
+margin-bottom:1rem;
+border:none;
+outline:none;
+border-radius:16px;
+background:rgba(255,255,255,.08);
+color:white;
+
+}
+
+.submit-btn{
+
+width:100%;
+padding:18px;
+border:none;
+border-radius:16px;
+background:linear-gradient(135deg,var(--gold),#b8924f);
+color:white;
+text-transform:uppercase;
+letter-spacing:.14em;
+cursor:pointer;
+margin-top:1rem;
+
+}
+
+/* =========================
+FOOTER
+========================= */
+
+footer{
+
+background:#102030;
+color:white;
+padding:80px 7% 40px;
+
+}
+
+.footer-grid{
+
+display:grid;
+grid-template-columns:2fr 1fr 1fr;
+gap:4rem;
+margin-bottom:4rem;
+
+}
+
+.footer-logo{
+
+font-family:'Cormorant Garamond',serif;
+font-size:2rem;
+margin-bottom:1rem;
+
+}
+
+.footer-text{
+
+max-width:420px;
+line-height:1.9;
+color:rgba(255,255,255,.65);
+
+}
+
+.footer-links{
+
+display:flex;
+flex-direction:column;
+gap:1rem;
+
+}
+
+.footer-links a{
+
+text-decoration:none;
+color:rgba(255,255,255,.7);
+
+}
+
+.footer-bottom{
+
+padding-top:2rem;
+border-top:1px solid rgba(255,255,255,.08);
+display:flex;
+justify-content:space-between;
+flex-wrap:wrap;
+gap:1rem;
+font-size:.85rem;
+color:rgba(255,255,255,.4);
+
+}
+
+/* =========================
+FLOAT BUTTONS
+========================= */
+
+.float-buttons{
+
+position:fixed;
+right:18px;
+bottom:18px;
+display:flex;
+flex-direction:column;
+gap:1rem;
+z-index:999;
+
+}
+
+.float-btn{
+
+width:62px;
+height:62px;
+border-radius:50%;
+display:flex;
+align-items:center;
+justify-content:center;
+text-decoration:none;
+font-size:1.4rem;
+color:white;
+box-shadow:0 20px 40px rgba(0,0,0,.18);
+
+}
+
+.whatsapp{
+background:#25d366;
+}
+
+.call{
+background:#0f7aa8;
+}
+
+/* =========================
+MOBILE
+========================= */
+
+@media(max-width:768px){
+
+section{
+padding:80px 22px;
+}
+
+.nav-links{
+display:none;
+}
+
+.hero-grid,
+.doctor-grid,
+.appt-grid{
+grid-template-columns:1fr;
+gap:3rem;
+}
+
+.hero-title{
+font-size:3.3rem;
+}
+
+.hero-card img{
+height:360px;
+}
+
+.hero-floating{
+left:18px;
+bottom:-20px;
+width:calc(100% - 36px);
+}
+
+.hero-right{
+padding-bottom:50px;
+}
+
+.services-grid,
+.reviews-grid{
+grid-template-columns:1fr;
+}
+
+.gallery-grid{
+grid-template-columns:1fr 1fr;
+gap:12px;
+}
+
+.gallery-card img{
+height:160px;
+}
+
+.gallery-content{
+padding:1rem;
+}
+
+.gallery-content h3{
+font-size:1.1rem;
+}
+
+.gallery-content p{
+font-size:.8rem;
+}
+
+.doctor-image{
+height:420px;
+}
+
+.footer-grid{
+grid-template-columns:1fr;
+}
+
+.footer-bottom{
+flex-direction:column;
+align-items:flex-start;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- =========================
+NAVBAR
+========================= -->
+
+<nav class="navbar">
+
+<!-- LOGO -->
+
+<div class="logo">
+
+<a href="index.html">
+LEAD Clinics
+</a>
+
+</div>
+
+<!-- HAMBURGER -->
+
+<div class="hamburger" id="hamburger">
+
+<span></span>
+<span></span>
+<span></span>
+
+</div>
+
+<!-- NAV LINKS -->
+
+<div class="nav-menu" id="navMenu">
+
+<a href="index.html">
+Home
+</a>
+
+<a href="services.html">
+Services
+</a>
+
+<a href="doctor.html">
+Doctor
+</a>
+
+<a href="contact.html">
+Contact
+</a>
+
+</div>
+
+</nav>
+
+<section id="hero">
+
+<div class="container hero-grid">
+
+<div class="hero-left">
+
+<div class="section-tag">
+London Endocrine & Diabetes Clinics
+</div>
+
+<h1 class="hero-title">
+Modern Diabetes &<br>
+Hormone Care.<br>
+Designed Around You.
+</h1>
+
+<p class="hero-sub">
+Advanced Diabetes, Thyroid and Endocrinology care in Vijayawada with modern diagnosis, compassionate consultations and long-term patient-focused treatment guidance.
+</p>
+
+<div class="hero-buttons">
+
+<a href="#appointment" class="hero-btn hero-primary">
+Book Appointment
+</a>
+
+<a href="https://wa.me/919988284444" class="hero-btn hero-secondary">
+WhatsApp
+</a>
+
+</div>
+
+</div>
+
+<div class="hero-right">
+
+<div class="hero-card">
+
+<img src="https://images.unsplash.com/photo-1516549655169-df83a0774514?q=80&w=1600&auto=format&fit=crop">
+
+</div>
+
+<div class="hero-floating">
+
+<h3>
+4.9 ★
+</h3>
+
+<p>
+534+ Reviews
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="services">
+
+<div class="container">
+
+<div class="section-tag">
+Specialist Services
+</div>
+
+<h2 class="section-title">
+Advanced Diabetes &<br>
+Endocrine Treatments
+</h2>
+
+<p class="section-sub">
+Comprehensive diagnosis, prevention and long-term treatment support for diabetes, thyroid, obesity and hormone-related conditions.
+</p>
+
+<div class="services-grid">
+
+<a href="services.html" class="service-card">
+
+<img src="https://images.unsplash.com/photo-1579154204601-01588f351e67?q=80&w=1200&auto=format&fit=crop">
+
+<div class="service-content">
+
+<div class="service-top">
+
+<h3>
+Diabetes Care
+</h3>
+
+<div class="service-arrow">
+↗
+</div>
+
+</div>
+
+<p>
+Type 1, Type 2, gestational diabetes, insulin therapy, CGMS and diabetes reversal support.
+</p>
+
+</div>
+
+</a>
+
+<a href="services.html" class="service-card">
+
+<img src="https://images.unsplash.com/photo-1581595219315-a187dd40c322?q=80&w=1200&auto=format&fit=crop">
+
+<div class="service-content">
+
+<div class="service-top">
+
+<h3>
+Hormone Disorders
+</h3>
+
+<div class="service-arrow">
+↗
+</div>
+
+</div>
+
+<p>
+Thyroid disorders, PCOS, infertility, adrenal disorders and endocrine evaluations.
+</p>
+
+</div>
+
+</a>
+
+<a href="services.html" class="service-card">
+
+<img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?q=80&w=1200&auto=format&fit=crop">
+
+<div class="service-content">
+
+<div class="service-top">
+
+<h3>
+Metabolic Health
+</h3>
+
+<div class="service-arrow">
+↗
+</div>
+
+</div>
+
+<p>
+Obesity management, cholesterol care, hypertension and metabolic disorder treatments.
+</p>
+
+</div>
+
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="doctor">
+
+<div class="container">
+
+<div class="section-tag">
+Meet The Specialist
+</div>
+
+<h2 class="section-title">
+Dr. Ganguri Murali Krishna
+</h2>
+
+<p class="section-sub">
+MBBS, MRCP(UK), MRCP Diabetes & Endocrinology UK · Consultant in Diabetes & Endocrinology
+</p>
+
+<div class="doctor-grid">
+
+<div>
+
+<img 
+src="image.png"
+class="doctor-image"
+>
+
+</div>
+
+<div>
+
+<h2 class="doctor-name">
+UK-Trained Endocrinologist
+</h2>
+
+<p class="doctor-desc">
+Dr. Murali Krishna Ganguri trained in the UK for 13 years and returned to Andhra Pradesh to provide advanced Diabetes and Endocrinology care. His mission is to spread awareness about Diabetes prevention and long-term metabolic health.
+</p>
+
+<div class="doctor-points">
+
+<div class="doctor-point">
+
+<div class="point-icon">
+✓
+</div>
+
+<div>
+
+<h4>
+Diabetes Reversal Guidance
+</h4>
+
+<p>
+Lifestyle-focused diabetes management and sugar level control support.
+</p>
+
+</div>
+
+</div>
+
+<div class="doctor-point">
+
+<div class="point-icon">
+✓
+</div>
+
+<div>
+
+<h4>
+Advanced Endocrine Care
+</h4>
+
+<p>
+Specialized treatment for thyroid, hormonal and metabolic disorders.
+</p>
+
+</div>
+
+</div>
+
+<div class="doctor-point">
+
+<div class="point-icon">
+✓
+</div>
+
+<div>
+
+<h4>
+Patient-Focused Consultation
+</h4>
+
+<p>
+Calm, supportive and modern consultation experience.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="reviews">
+
+<div class="container">
+
+<div class="section-tag">
+Patient Testimonials
+</div>
+
+<h2 class="section-title">
+What Patients Say
+</h2>
+
+<div class="reviews-grid">
+
+<div class="review-card">
+
+<div class="review-user">
+
+<img src="https://randomuser.me/api/portraits/men/32.jpg" class="review-profile">
+
+<div>
+
+<h4>
+Molugu Kamalakanth
+</h4>
+
+<div class="stars">
+★★★★★
+</div>
+
+</div>
+
+</div>
+
+<p>
+Doctor Murali Krishna is a wonderful endocrinologist and the staff are very attentive, friendly and supportive.
+</p>
+
+</div>
+
+<div class="review-card">
+
+<div class="review-user">
+
+<img src="https://randomuser.me/api/portraits/men/55.jpg" class="review-profile">
+
+<div>
+
+<h4>
+Krishna Rao
+</h4>
+
+<div class="stars">
+★★★★★
+</div>
+
+</div>
+
+</div>
+
+<p>
+The doctor listened carefully, answered all my questions and made me feel very comfortable.
+</p>
+
+</div>
+
+<div class="review-card">
+
+<div class="review-user">
+
+<img src="https://randomuser.me/api/portraits/women/44.jpg" class="review-profile">
+
+<div>
+
+<h4>
+Lakshmi Devi
+</h4>
+
+<div class="stars">
+★★★★★
+</div>
+
+</div>
+
+</div>
+
+<p>
+Clinic atmosphere is excellent and the staff behaviour is very professional and caring.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="gallery">
+
+<div class="container">
+
+<div class="section-tag">
+Inside LEAD Clinics
+</div>
+
+<h2 class="section-title">
+A Modern Care Experience
+</h2>
+
+<div class="gallery-grid">
+
+<div class="gallery-card">
+
+<img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?q=80&w=1200&auto=format&fit=crop">
+
+<div class="gallery-content">
+
+<h3>
+Advanced Consultation Rooms
+</h3>
+
+<p>
+Comfortable and patient-focused consultation environments.
+</p>
+
+</div>
+
+</div>
+
+<div class="gallery-card">
+
+<img src="https://images.unsplash.com/photo-1584515933487-779824d29309?q=80&w=1200&auto=format&fit=crop">
+
+<div class="gallery-content">
+
+<h3>
+Modern Diabetes Evaluation
+</h3>
+
+<p>
+Technology-supported diagnosis and metabolic health assessments.
+</p>
+
+</div>
+
+</div>
+
+<div class="gallery-card">
+
+<img src="https://images.unsplash.com/photo-1516549655169-df83a0774514?q=80&w=1200&auto=format&fit=crop">
+
+<div class="gallery-content">
+
+<h3>
+Professional Care Team
+</h3>
+
+<p>
+Supportive consultations and personalized patient care.
+</p>
+
+</div>
+
+</div>
+
+<div class="gallery-card">
+
+<img src="https://images.unsplash.com/photo-1538108149393-fbbd81895907?q=80&w=1200&auto=format&fit=crop">
+
+<div class="gallery-content">
+
+<h3>
+Long-Term Health Support
+</h3>
+
+<p>
+Structured treatment planning and follow-up guidance.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="appointment">
+
+<div class="container appt-grid">
+
+<div>
+
+<div class="section-tag">
+Book Appointment
+</div>
+
+<h2 class="section-title">
+Start Your Consultation Journey
+</h2>
+
+<p class="section-sub" style="color:rgba(255,255,255,.7)">
+Schedule your Diabetes & Endocrinology consultation today.
+</p>
+
+</div>
+
+<div class="form-card">
+
+<input type="text" placeholder="Full Name">
+
+<input type="tel" placeholder="Phone Number">
+
+<select>
+
+<option>Select Service</option>
+
+<option>Diabetes Care</option>
+
+<option>Hormone Disorders</option>
+
+<option>Metabolic Health</option>
+
+</select>
+
+<select>
+
+<option>Preferred Time</option>
+
+<option>Morning</option>
+
+<option>Afternoon</option>
+
+<option>Evening</option>
+
+</select>
+
+<button class="submit-btn">
+Book Appointment
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<div class="footer-grid">
+
+<div>
+
+<div class="footer-logo">
+LEAD Clinics
+</div>
+
+<p class="footer-text">
+London Endocrine & Diabetes Clinics providing advanced Diabetes and Endocrinology care in Vijayawada.
+</p>
+
+</div>
+
+<div>
+
+<h4 style="margin-bottom:1rem">
+Contact
+</h4>
+
+<div class="footer-links">
+
+<a href="#">
+9988284444
+</a>
+
+<a href="#">
+contact@leadclinics.com
+</a>
+
+<a href="#">
+Dasarivari Street, Vijayawada
+</a>
+
+</div>
+
+</div>
+
+<div>
+
+<h4 style="margin-bottom:1rem">
+Timings
+</h4>
+
+<div class="footer-links">
+
+<a href="#">
+Mon-Sat · 8AM - 6PM
+</a>
+
+<a href="#">
+Tuesday · 8AM - 2PM
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="footer-bottom">
+
+<div>
+© 2026 LEAD Clinics
+</div>
+
+<div>
+Designed for modern Diabetes & Endocrine care
+</div>
+
+</div>
+
+</footer>
+
+<div class="float-buttons">
+
+<a href="https://wa.me/919988284444" class="float-btn whatsapp">
+💬
+</a>
+
+<a href="tel:9988284444" class="float-btn call">
+📞
+</a>
+
+</div>
+
+<script>
+
+
+
+
+
+/* HAMBURGER */
+
+const hamburger = document.getElementById("hamburger");
+
+const navMenu = document.getElementById("navMenu");
+
+/* OPEN MENU */
+
+hamburger.addEventListener("click", function(e){
+
+e.stopPropagation();
+
+navMenu.classList.toggle("active");
+
+});
+
+/* CLOSE WHEN CLICK OUTSIDE */
+
+document.addEventListener("click", function(event){
+
+if(
+!navMenu.contains(event.target)
+&&
+!hamburger.contains(event.target)
+){
+
+navMenu.classList.remove("active");
+
+}
+
+});
+
+/* CLOSE WHEN LINK CLICKED */
+
+const navLinks = document.querySelectorAll(".nav-menu a");
+
+navLinks.forEach(link => {
+
+link.addEventListener("click", () => {
+
+navMenu.classList.remove("active");
+
+});
+
+});
+
+
+
+
+
+window.addEventListener("scroll",()=>{
+
+const nav=document.getElementById("navbar");
+
+if(window.scrollY>50){
+
+nav.classList.add("scrolled");
+
+}
+else{
+
+nav.classList.remove("scrolled");
+
+}
+
+});
+
+</script>
+
+</body>
+
+</html>

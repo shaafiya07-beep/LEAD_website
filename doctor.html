@@ -1,0 +1,471 @@
+<!-- =========================================
+FILE: doctor.html
+========================================= -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Doctor | LEAD Clinics</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:'DM Sans',sans-serif;
+background:#f7fbfd;
+color:#102030;
+}
+
+section{
+padding:110px 7%;
+}
+
+.container{
+max-width:1300px;
+margin:auto;
+}
+
+/* =========================
+NAVBAR
+========================= */
+
+.navbar{
+
+position:fixed;
+
+top:0;
+left:0;
+
+width:100%;
+
+padding:22px 7%;
+
+display:flex;
+
+justify-content:space-between;
+align-items:center;
+
+background:white;
+
+z-index:9999;
+
+box-shadow:0 10px 30px rgba(0,0,0,0.05);
+
+}
+
+/* LOGO */
+
+.logo a{
+
+text-decoration:none;
+
+font-size:2rem;
+
+font-family:'Cormorant Garamond', serif;
+
+font-weight:700;
+
+color:#102030;
+
+}
+
+/* DESKTOP MENU */
+
+.nav-menu{
+
+display:flex;
+
+align-items:center;
+
+gap:2.5rem;
+
+}
+
+.nav-menu a{
+
+text-decoration:none;
+
+font-size:.9rem;
+
+letter-spacing:.15em;
+
+text-transform:uppercase;
+
+color:#102030;
+
+transition:.3s;
+
+}
+
+.nav-menu a:hover{
+
+color:#0f7aa8;
+
+}
+
+/* HAMBURGER */
+
+.hamburger{
+
+display:none;
+
+flex-direction:column;
+
+gap:6px;
+
+cursor:pointer;
+
+}
+
+.hamburger span{
+
+width:28px;
+height:2px;
+
+background:#102030;
+
+transition:.3s;
+
+}
+
+/* =========================
+MOBILE
+========================= */
+
+@media(max-width:768px){
+
+.hamburger{
+display:flex;
+z-index:10001;
+}
+
+.nav-menu{
+
+position:fixed;
+
+top:0;
+right:-100%;
+
+width:270px;
+height:100vh;
+
+background:white;
+
+display:flex;
+
+flex-direction:column;
+
+justify-content:center;
+align-items:flex-start;
+
+padding:40px;
+
+gap:2rem;
+
+transition:.4s ease;
+
+box-shadow:-10px 0 30px rgba(0,0,0,0.08);
+
+}
+
+.nav-menu.active{
+right:0;
+}
+
+.nav-menu a{
+
+font-size:1rem;
+
+color:#102030;
+
+}
+}
+.hero{
+
+padding-top:180px;
+
+}
+
+.hero-grid{
+
+display:grid;
+grid-template-columns:1fr 1fr;
+
+gap:5rem;
+
+align-items:center;
+
+}
+
+.hero img{
+
+width:100%;
+height:760px;
+
+object-fit:cover;
+
+border-radius:34px;
+
+}
+
+.hero h1{
+
+font-family:'Cormorant Garamond',serif;
+
+font-size:5rem;
+
+line-height:1;
+
+margin-bottom:1rem;
+
+}
+
+.hero h3{
+
+font-size:1rem;
+
+letter-spacing:.18em;
+
+text-transform:uppercase;
+
+color:#0f7aa8;
+
+margin-bottom:1rem;
+
+}
+
+.hero p{
+
+line-height:2;
+
+color:#64748b;
+
+margin-bottom:2rem;
+
+}
+
+.qualifications{
+
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:1rem;
+
+}
+
+.qualifications div{
+
+background:white;
+
+padding:1.2rem;
+
+border-radius:18px;
+
+box-shadow:0 10px 30px rgba(0,0,0,.05);
+
+}
+
+@media(max-width:768px){
+
+.hero-grid{
+grid-template-columns:1fr;
+}
+
+.hero h1{
+font-size:3rem;
+}
+
+.nav-links{
+display:none;
+}
+
+.hero img{
+height:420px;
+}
+
+.qualifications{
+grid-template-columns:1fr;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- =========================
+NAVBAR
+========================= -->
+
+<nav class="navbar">
+
+<!-- LOGO -->
+
+<div class="logo">
+
+<a href="index.html">
+LEAD Clinics
+</a>
+
+</div>
+
+<!-- HAMBURGER -->
+
+<div class="hamburger" id="hamburger">
+
+<span></span>
+<span></span>
+<span></span>
+
+</div>
+
+<!-- NAV LINKS -->
+
+<div class="nav-menu" id="navMenu">
+
+<a href="index.html">
+Home
+</a>
+
+<a href="services.html">
+Services
+</a>
+
+<a href="doctor.html">
+Doctor
+</a>
+
+<a href="contact.html">
+Contact
+</a>
+
+</div>
+
+</nav>
+
+<section class="hero">
+
+<div class="container hero-grid">
+
+<div>
+
+<img src="image.png">
+
+</div>
+
+<div>
+
+<h3>
+Meet The Specialist
+</h3>
+
+<h1>
+Dr. Ganguri<br>
+Murali Krishna
+</h1>
+
+<p>
+Dr. Murali Krishna Ganguri completed his MBBS in India and later trained in the United Kingdom for 13 years in Diabetes & Endocrinology. He returned to Andhra Pradesh to provide modern endocrine and diabetes care with a patient-first approach.
+</p>
+
+<p>
+He founded LEAD Clinics in 2021 with a mission to improve awareness about Diabetes prevention, metabolic health and hormone disorders.
+</p>
+
+<div class="qualifications">
+
+<div>
+MBBS
+</div>
+
+<div>
+MRCP (UK)
+</div>
+
+<div>
+MRCP Diabetes & Endocrinology UK
+</div>
+
+<div>
+CCT Newcastle UK
+</div>
+
+<div>
+General Internal Medicine
+</div>
+
+<div>
+13 Years UK Experience
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+<script>
+    /* HAMBURGER */
+
+const hamburger = document.getElementById("hamburger");
+
+const navMenu = document.getElementById("navMenu");
+
+/* OPEN MENU */
+
+hamburger.addEventListener("click", function(e){
+
+e.stopPropagation();
+
+navMenu.classList.toggle("active");
+
+});
+
+/* CLOSE WHEN CLICK OUTSIDE */
+
+document.addEventListener("click", function(event){
+
+if(
+!navMenu.contains(event.target)
+&&
+!hamburger.contains(event.target)
+){
+
+navMenu.classList.remove("active");
+
+}
+
+});
+
+/* CLOSE WHEN LINK CLICKED */
+
+const navLinks = document.querySelectorAll(".nav-menu a");
+
+navLinks.forEach(link => {
+
+link.addEventListener("click", () => {
+
+navMenu.classList.remove("active");
+
+});
+
+});
+
+</script>
+</body>
+</html>
